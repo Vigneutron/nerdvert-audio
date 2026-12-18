@@ -115,6 +115,11 @@ footer{font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 
 .repair .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.note{font-size:15px;color:var(--soft)}
+.plist{list-style:none;margin:8px 0 16px;padding:0;border-top:1px solid var(--line)}
+.plist li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.plist b{font:700 18px "Chakra Petch",sans-serif;color:var(--ink);white-space:nowrap}
+.plist small{grid-column:1/-1;font-size:13px;color:var(--soft)}
 .fix{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .fix li{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--yel);border-radius:12px;padding:14px 18px;font-size:16px;color:var(--soft)}
 .fix b{display:block;font:700 20px "Chakra Petch",sans-serif;color:var(--ink)}
@@ -266,7 +271,18 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
     <div>
       <h2>Amp and gear repair</h2>
       <p>The engineering side of Nerdvert. If your rig is crackling, humming, cutting out or just dead, bring it in. I'll find the fault and tell you what it'll take before any work starts, so you only pay for the fix you agree to.</p>
-      <p><span class="todo"><b>To fill:</b> bench fee for a diagnosis, typical prices and turnaround</span></p>
+      <p class="note">Starting prices, plus parts. You get a firm quote before I touch anything.</p>
+      <ul class="plist">
+        <li><span>Diagnosis</span><b>$25</b><small>credited toward the repair if you go ahead</small></li>
+        <li><span>Scratchy pots and jacks cleaned</span><b>$20</b></li>
+        <li><span>Jack or pot replaced</span><b>from $15</b></li>
+        <li><span>Pedal repair</span><b>from $25</b><small>switches, jacks, power, solder joints</small></li>
+        <li><span>Pickup swap</span><b>from $40</b><small>per pickup</small></li>
+        <li><span>Cable re-terminated</span><b>from $10</b><small>per cable</small></li>
+        <li><span>Amp service and retube</span><b>from $50</b><small>plus tubes</small></li>
+        <li><span>Anything bigger</span><b>$30/hour</b></li>
+      </ul>
+      <p><span class="todo"><b>To fill:</b> usual turnaround and how to drop gear off</span></p>
     </div>
     <ul class="fix">
       <li><b>Amps</b>Noise, hum, dropouts, scratchy controls, worn jacks <span class="todo"><b>To confirm:</b> tube amps, solid state or both</span></li>
@@ -326,7 +342,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
       <div><span>Typical full-band day</span><strong>6 to 8 hours, 1 to 5 songs</strong></div>
       <div><span>Rough mixes</span><strong>Same day or a separate session</strong></div>
       <div><span>Mixing and mastering only</span><strong><span class="todo"><b>To fill:</b> per song or hourly</span></strong></div>
-      <div><span>Repair diagnosis</span><strong><span class="todo"><b>To fill:</b> bench fee</span></strong></div>
+      <div><span>Repair diagnosis</span><strong>$25, credited toward the repair</strong></div>
       <div><span>Where</span><strong><span class="todo"><b>To fill:</b> studio or town</span></strong></div>
       <div><span>When</span><strong><span class="todo"><b>To fill:</b> days and hours you book</span></strong></div>
     </div>
