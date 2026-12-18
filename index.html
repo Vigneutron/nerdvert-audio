@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nerdvert Audio</title>
-<meta name="claude:search" content="A one-page website for Nerdvert Audio, a small recording, mixing and mastering service for bands and home recordists. It shows the services, how a session runs, the engineer's background, rates and a contact section. It looks like a vintage reel-to-reel tape machine on a deep console-green page with signal-yellow meters. Also a studio site, engineer portfolio or music production landing page.">
+<meta name="claude:search" content="A one-page website for Nerdvert Audio, a small recording, mixing, mastering and amp and gear repair service for bands and home recordists. It shows the services, how a session runs, the engineer's background, rates and a contact section. It looks like a vintage reel-to-reel tape machine on a deep console-green page with signal-yellow meters. Also a studio site, engineer portfolio or music production landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -114,7 +114,12 @@ nav .wrap{display:flex;gap:20px;align-items:center;padding:12px max(5vw,16px);ma
 footer{font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 
-@media(max-width:820px){.hero .wrap,.about .wrap,.rate{grid-template-columns:minmax(0,1fr)}.hero svg{order:-1;max-width:520px}}
+.repair .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.fix{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fix li{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--yel);border-radius:12px;padding:14px 18px;font-size:16px;color:var(--soft)}
+.fix b{display:block;font:700 20px "Chakra Petch",sans-serif;color:var(--ink)}
+.fix .todo{margin-top:6px}
+@media(max-width:820px){.hero .wrap,.about .wrap,.repair .wrap,.rate{grid-template-columns:minmax(0,1fr)}.hero svg{order:-1;max-width:520px}}
 </style>
 </head>
 <body>
@@ -130,6 +135,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
     <div class="links">
       <a href="#services">Services</a>
       <a href="#sessions">Sessions</a>
+      <a href="#repair">Repair</a>
       <a href="#about">About</a>
       <a href="#listen">Listen</a>
       <a href="#rates">Rates</a>
@@ -142,7 +148,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <div class="wrap">
     <div>
       <h1>Recording, mixing and mastering for bands that want to sound like themselves</h1>
-      <p>Nerdvert Audio is run by Rainor Vigneault, a gigging guitarist and electrical-engineering nerd on the New Hampshire Seacoast. Bring a full band, a pile of home demos or an album that's almost there.</p>
+      <p>Nerdvert Audio is run by Rainor Vigneault, a gigging guitarist and electrical-engineering nerd on the New Hampshire Seacoast. Bring a full band, a pile of home demos, an album that's almost there, or an amp that's started acting up.</p>
       <div class="cta">
         <a class="btn" href="#contact">Book a session</a>
         <a class="btn ghost" href="#sessions">How sessions work</a>
@@ -209,7 +215,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 <section class="band" id="services">
   <div class="wrap">
     <h2>What I can do for your songs</h2>
-    <p class="soft">Most projects mix and match these. Tell me what you have and where you want it to end up.</p>
+    <p class="soft">Most projects mix and match these. Repair is further down. Tell me what you have and where you want it to end up.</p>
     <div class="svc">
       <div><h3>Tracking</h3><p>Full-band sessions or one instrument at a time, close-miked and set up so you can fix parts later.</p></div>
       <div><h3>Mixing</h3><p>Balance, tone and space for recordings made here or anywhere else, including home sessions from Logic, iRig rigs and phones.</p></div>
@@ -252,6 +258,23 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
       <li><b>Mix</b>Rough mixes at the end of the day, or a separate mix session.</li>
       <li><b>Master</b>Final versions ready to release or send to venues.</li>
     </ol>
+  </div>
+</section>
+
+<section class="band repair" id="repair">
+  <div class="wrap">
+    <div>
+      <h2>Amp and gear repair</h2>
+      <p>The engineering side of Nerdvert. If your rig is crackling, humming, cutting out or just dead, bring it in. I'll find the fault and tell you what it'll take before any work starts, so you only pay for the fix you agree to.</p>
+      <p><span class="todo"><b>To fill:</b> bench fee for a diagnosis, typical prices and turnaround</span></p>
+    </div>
+    <ul class="fix">
+      <li><b>Amps</b>Noise, hum, dropouts, scratchy controls, worn jacks <span class="todo"><b>To confirm:</b> tube amps, solid state or both</span></li>
+      <li><b>Pedals</b>Dead switches, broken jacks, power problems, failed solder joints</li>
+      <li><b>Guitars and basses</b>Crackly pots, loose output jacks, wiring and pickup swaps</li>
+      <li><b>Cables and leads</b>Re-terminating instrument, patch and mic cables</li>
+      <li><b>Studio gear</b><span class="todo"><b>To confirm:</b> whether you take interfaces, mixers, speakers or other gear</span></li>
+    </ul>
   </div>
 </section>
 
@@ -303,6 +326,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
       <div><span>Typical full-band day</span><strong>6 to 8 hours, 1 to 5 songs</strong></div>
       <div><span>Rough mixes</span><strong>Same day or a separate session</strong></div>
       <div><span>Mixing and mastering only</span><strong><span class="todo"><b>To fill:</b> per song or hourly</span></strong></div>
+      <div><span>Repair diagnosis</span><strong><span class="todo"><b>To fill:</b> bench fee</span></strong></div>
       <div><span>Where</span><strong><span class="todo"><b>To fill:</b> studio or town</span></strong></div>
       <div><span>When</span><strong><span class="todo"><b>To fill:</b> days and hours you book</span></strong></div>
     </div>
@@ -319,7 +343,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 
 <footer class="band green" style="padding-block:24px">
   <div class="wrap">
-    <span>Nerdvert Audio · New Hampshire Seacoast</span>
+    <span>Nerdvert Audio · Recording, mixing, mastering and repair · New Hampshire Seacoast</span>
     <span class="soft">© 2026 Rainor Vigneault</span>
   </div>
 </footer>
