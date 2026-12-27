@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nerdvert Audio</title>
-<meta name="claude:search" content="A one-page website for Nerdvert Audio, a small recording, mixing, mastering and amp and gear repair service for bands and home recordists. It shows the services, how a session runs, the engineer's background, rates and a contact section. It looks like a vintage reel-to-reel tape machine on a deep console-green page with signal-yellow meters. Also a studio site, engineer portfolio or music production landing page.">
+<meta name="claude:search" content="A one-page website for Nerdvert Audio, a small recording, mixing, mastering and amp and gear repair service for bands and home recordists. It shows the services, how a session runs, the engineer's background, studio photos, songs to play, rates and a contact section. It looks like a vintage reel-to-reel tape machine on a deep console-green page with signal-yellow meters. Also a studio site, engineer portfolio or music production landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -106,6 +106,17 @@ nav .wrap{display:flex;gap:20px;align-items:center;padding:12px max(5vw,16px);ma
 
 /* listen */
 .tracks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:24px}
+.song{display:flex;flex-direction:column;gap:12px}
+.play{position:relative;aspect-ratio:16/9;width:100%;border:0;border-radius:12px;cursor:pointer;background:radial-gradient(circle at 30% 40%,#2b4a43,#101a18);display:grid;place-items:center;overflow:hidden;padding:0}
+.play:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.play .disc{width:42%;height:auto;aspect-ratio:1}
+.play .tri{position:absolute;width:64px;height:64px;border-radius:50%;background:var(--yel);box-shadow:0 6px 20px #0006}
+.play .tri::after{content:"";position:absolute;left:25px;top:20px;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #1d1d1d}
+.play:hover .tri{transform:scale(1.06)}
+.song iframe{aspect-ratio:16/9;width:100%;height:auto;border:0;border-radius:12px;background:#000}
+.song .info{display:flex;flex-direction:column;gap:2px}
+.song .info a{color:var(--ink);font-weight:600;text-decoration-color:var(--yel);text-underline-offset:3px}
+@media(prefers-reduced-motion:reduce){.play:hover .tri{transform:none}}
 .trk{display:flex;gap:14px;align-items:center}
 .trk a{color:var(--ink);font-weight:600;text-decoration-color:var(--yel);text-underline-offset:3px}
 .disc{flex:none;width:64px;height:64px;border-radius:50%;background:radial-gradient(circle,var(--yel) 0 12%,#1d1d1d 13% 100%);box-shadow:inset 0 0 0 6px #2b2b2b,inset 0 0 0 7px #444}
@@ -345,9 +356,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
     <h2>Listen</h2>
     <p class="soft">Records I've recorded, mixed, mastered or produced.</p>
     <div class="tracks">
-      <div class="trk"><div class="disc" aria-hidden="true"></div><div><strong>Twin Flame (album)</strong><br><span>Twin Flame: Rainor Vigneault, Emily Kobrenski and Madison Russo</span><br><span class="soft">Recorded, mixed and mastered by me</span><br><a href="https://youtube.com/playlist?list=OLAK5uy_lLoMlEFjBDXhR2Hnktar7B1GS6FjEOq8M" target="_blank" rel="noopener">YouTube</a></div></div>
-      <div class="trk"><div class="disc" aria-hidden="true"></div><div><strong>&ldquo;Right Hook&rdquo;</strong><br><span>Coyote Smoke</span><br><span class="soft">Recorded, mixed and mastered by me</span><br><a href="https://youtu.be/dWf1FDCmj1U" target="_blank" rel="noopener">YouTube</a> · <a href="https://open.spotify.com/track/6EoZaQwPJqyGVbzhSFZTep" target="_blank" rel="noopener">Spotify</a></div></div>
-      <div class="trk"><div class="disc" aria-hidden="true"></div><div><strong>&ldquo;Ivory&rdquo;</strong><br><span>Marvel Prone</span><br><span class="soft">Recorded and mixed by Steve Albini</span><br><a href="https://youtu.be/_mvSDHj_AjI" target="_blank" rel="noopener">YouTube</a></div></div>
+      <div class="song"><button class="play" type="button" data-src="https://www.youtube-nocookie.com/embed/videoseries?list=OLAK5uy_lLoMlEFjBDXhR2Hnktar7B1GS6FjEOq8M" aria-label="Play Twin Flame (album)"><span class="disc" aria-hidden="true"></span><span class="tri" aria-hidden="true"></span></button><div class="info"><strong>Twin Flame (album)</strong><span>Twin Flame: Rainor Vigneault, Emily Kobrenski and Madison Russo</span><span class="soft">Recorded, mixed and mastered by me</span><span><a href="https://youtube.com/playlist?list=OLAK5uy_lLoMlEFjBDXhR2Hnktar7B1GS6FjEOq8M" target="_blank" rel="noopener">YouTube</a></span></div></div>
+      <div class="song"><button class="play" type="button" data-src="https://www.youtube-nocookie.com/embed/dWf1FDCmj1U" aria-label="Play Right Hook"><span class="disc" aria-hidden="true"></span><span class="tri" aria-hidden="true"></span></button><div class="info"><strong>&ldquo;Right Hook&rdquo;</strong><span>Coyote Smoke</span><span class="soft">Recorded, mixed and mastered by me</span><span><a href="https://youtu.be/dWf1FDCmj1U" target="_blank" rel="noopener">YouTube</a> · <a href="https://open.spotify.com/track/6EoZaQwPJqyGVbzhSFZTep" target="_blank" rel="noopener">Spotify</a></span></div></div>
+      <div class="song"><button class="play" type="button" data-src="https://www.youtube-nocookie.com/embed/_mvSDHj_AjI" aria-label="Play Ivory"><span class="disc" aria-hidden="true"></span><span class="tri" aria-hidden="true"></span></button><div class="info"><strong>&ldquo;Ivory&rdquo;</strong><span>Marvel Prone</span><span class="soft">Recorded and mixed by Steve Albini</span><span><a href="https://youtu.be/_mvSDHj_AjI" target="_blank" rel="noopener">YouTube</a></span></div></div>
     </div>
     <h3 style="margin-top:40px">Gear</h3>
     <p><span class="todo"><b>To fill:</b> your interface, mics, preamps and DAW</span></p>
@@ -392,5 +403,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   </div>
 </footer>
 
+<script>
+{
+  for(const b of document.querySelectorAll('.play')){
+    b.addEventListener('click',()=>{
+      const f=document.createElement('iframe');
+      f.src=b.dataset.src+(b.dataset.src.includes('?')?'&':'?')+'autoplay=1';
+      f.title=b.getAttribute('aria-label').replace('Play ','');
+      f.allow='autoplay; encrypted-media; picture-in-picture';
+      f.allowFullscreen=true;
+      b.replaceWith(f);
+    });
+  }
+}
+</script>
 </body>
 </html>
