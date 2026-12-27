@@ -93,6 +93,13 @@ nav .wrap{display:flex;gap:20px;align-items:center;padding:12px max(5vw,16px);ma
 .fact{background:var(--green2);border-radius:14px;padding:18px 20px}
 .fact strong{display:block;font:700 24px/1.15 "Chakra Petch",sans-serif;color:var(--yel);margin-bottom:4px}
 .fact span{color:#c4d6cd;font-size:15px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:20px}
+.gallery figure{margin:0;border-radius:12px;overflow:hidden;background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column}
+.gallery .wide{grid-column:span 2;grid-row:span 2}
+.gallery img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+.gallery .wide img{aspect-ratio:auto;flex:1;min-height:0}
+.gallery figcaption{font-size:14px;color:var(--soft);padding:8px 12px}
+@media(max-width:560px){.gallery .wide{grid-column:auto;grid-row:auto}.gallery .wide img{flex:none;aspect-ratio:3/4}}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}
 .chips span{background:light-dark(#e6ede8,#1c3a33);border-radius:999px;padding:4px 12px;font-size:15px}
 .green .chips span{background:#376d61}
@@ -142,6 +149,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
       <a href="#sessions">Sessions</a>
       <a href="#repair">Repair</a>
       <a href="#about">About</a>
+      <a href="#studio">Studio</a>
       <a href="#listen">Listen</a>
       <a href="#rates">Rates</a>
       <a href="#contact">Contact</a>
@@ -304,13 +312,29 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
       <div class="chips"><span>Indie rock</span><span>Punk rock</span><span>Grunge</span><span>Shoegaze</span><span>Psychedelic rock</span><span>Blues rock</span><span>Hard rock</span></div>
       <p class="soft" style="margin-bottom:6px">Records I keep coming back to</p>
       <div class="chips"><span>MGMT</span><span>Tame Impala</span><span>LCD Soundsystem</span><span>Gorillaz</span><span>Daft Punk</span><span>Radiohead</span><span>Nirvana</span><span>Led Zeppelin</span><span>The Beatles</span><span>The Rolling Stones</span></div>
-      <p><span class="todo"><b>To fill:</b> a photo of you at the desk or on stage</span></p>
     </div>
     <div class="facts">
-      <div class="fact"><strong>Recorded with Steve Albini</strong><span>A session with the legendary engineer</span></div>
+      <div class="fact"><strong>Recorded with Steve Albini</strong><span>Tracked Marvel Prone's album 11:22 at Electrical Audio in Chicago</span></div>
       <div class="fact"><strong>Opened for Dave Matthews, two years running</strong><span>With River Sang Wild on the Little Hazy Stage at the Bank of NH Pavilion</span></div>
       <div class="fact"><strong>Produced "Right-Hook"</strong><span>Coyote Smoke's first single, recorded at Milk St</span></div>
       <div class="fact"><strong>Plays in Marvel Prone</strong><span>Indie rock from the NH Seacoast</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="studio">
+  <div class="wrap">
+    <h2>Inside Electrical Audio</h2>
+    <p class="soft">Photos from tracking Marvel Prone's 11:22 with Steve Albini in Chicago.</p>
+    <div class="gallery">
+      <figure class="wide"><img src="img/ea-control-room.jpg" alt="The control room at Electrical Audio, with a Neotek console, racks of outboard gear and two monitor speakers" loading="lazy"><figcaption>The control room, with its Neotek console</figcaption></figure>
+      <figure><img src="img/ea-kit.jpg" alt="A drum kit on a rug in the live room, ringed by microphones" loading="lazy"><figcaption>The drum kit set up in the live room</figcaption></figure>
+      <figure><img src="img/ea-orange-marshall.jpg" alt="An Orange amp head on a worn Marshall cabinet, close-miked with two microphones" loading="lazy"><figcaption>An Orange head on a Marshall cab</figcaption></figure>
+      <figure><img src="img/ea-drummer.jpg" alt="A drummer tracking, seen from above" loading="lazy"><figcaption>Drums, from above</figcaption></figure>
+      <figure><img src="img/ea-guitar.jpg" alt="A guitarist playing a sunburst Stratocaster in the studio" loading="lazy"><figcaption>Guitar overdubs</figcaption></figure>
+      <figure><img src="img/ea-amp-mics.jpg" alt="A ribbon microphone on a short stand in front of a guitar cabinet" loading="lazy"><figcaption>Room mics on the amps</figcaption></figure>
+      <figure><img src="img/ea-keys.jpg" alt="A keyboard player at a synth in front of a red couch" loading="lazy"><figcaption>Keys on the couch</figcaption></figure>
+      <figure><img src="img/ea-kit-overhead.jpg" alt="The drum kit seen from above, with mic stands lined up behind it" loading="lazy"><figcaption>The kit, from the balcony</figcaption></figure>
     </div>
   </div>
 </section>
